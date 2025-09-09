@@ -1,0 +1,123 @@
+[
+  {
+    "Id": 0,
+    "Name": "Musa Bello",
+    "Email": "musa.bello@zoomauto.com",
+    "Role": "CEO",
+    "Company": "zoomauto",
+    "Inbox": [
+      {
+        "From": "bot@automation.local",
+        "To": "musa.bello@zoomauto.com",
+        "Subject": "Quick Suggestion for Your Website",
+        "Body": "Hi Musa Bello,\n\nI was reviewing your company\u0027s website and noticed a few areas where small improvements could really level up your online presence.\n\nPain points:\n- Welcome to ZoomAuto. We offer the best vehicule for modern drivers.\n- Our team is here to asist you with all your needs. Contact us today!\n\nThese small tweaks can boost user trust and make your brand shine even more. If you\u2019re open to a quick chat, I\u2019d love to offer suggestions.\n\nBest regards,\nYour Friendly Automation Bot",
+        "SentAt": "2025-08-28T21:08:24.4135074+01:00",
+        "IsReplied": true
+      },
+      {
+        "From": "bot@automation.local",
+        "To": "musa.bello@zoomauto.com",
+        "Subject": "Quick Suggestion for Your Website",
+        "Body": "Hi Musa Bello,\n\nI was reviewing your company\u0027s website and noticed a few areas where small improvements could really level up your online presence.\n\nPain points:\n- Welcome to ZoomAuto. We offer the best vehicule for modern drivers.\n- Our team is here to asist you with all your needs. Contact us today!\n\nThese small tweaks can boost user trust and make your brand shine even more. If you\u2019re open to a quick chat, I\u2019d love to offer suggestions.\n\nBest regards,\nYour Friendly Automation Bot",
+        "SentAt": "2025-08-28T21:25:06.7039954+01:00",
+        "IsReplied": true
+      },
+      {
+        "From": "bot@automation.local",
+        "To": "musa.bello@zoomauto.com",
+        "Subject": "Quick Suggestion for Your Website",
+        "Body": "Dear Musa Bello,\n\nI recently reviewed your company website and noticed some key areas for improvement.\n\nPain points:\n- Welcome to ZoomAuto. We offer the best vehicule for modern drivers.\n- Our team is here to asist you with all your needs. Contact us today!\n\nThese adjustments can enhance your brand perception and improve engagement. Would you be open to a quick call?\n\nBest regards,\nAutomation Outreach Engine",
+        "SentAt": "2025-08-28T22:30:08.3055077+01:00",
+        "IsReplied": true
+      },
+      {
+        "From": "bot@automation.local",
+        "To": "musa.bello@zoomauto.com",
+        "Subject": "Quick Suggestion for Your Website",
+        "Body": "Dear Musa Bello,\n\nI recently reviewed your company website and noticed some key areas for improvement.\n\nPain points:\n- Slow loading homepage\n- Broken link on pricing page\n- Site not responsive on mobile\n\nThese adjustments can enhance your brand perception and improve engagement. Would you be open to a quick call?\n\nBest regards,\nAutomation Outreach Engine",
+        "SentAt": "2025-08-29T07:43:49.3468553+01:00",
+        "IsReplied": true
+      }
+    ],
+    "Notes": "",
+    "PasswordHash": "",
+    "Salt": "",
+    "CreatedAt": "2025-09-09T19:59:01.877335Z",
+    "LastLoginAt": null,
+    "IsActive": true
+  },
+  {
+    "Id": 0,
+    "Name": "Tunde Ojo",
+    "Email": "tunde.ojo@zoomauto.com",
+    "Role": "CTO",
+    "Company": "zoomauto",
+    "Inbox": [],
+    "Notes": "",
+    "PasswordHash": "",
+    "Salt": "",
+    "CreatedAt": "2025-09-09T19:59:01.8774131Z",
+    "LastLoginAt": null,
+    "IsActive": true
+  },
+  {
+    "Id": 0,
+    "Name": "Adaeze Okoro",
+    "Email": "adaeze.okoro@skytech.com",
+    "Role": "CEO",
+    "Company": "skytech",
+    "Inbox": [
+      {
+        "From": "bot@automation.local",
+        "To": "adaeze.okoro@skytech.com",
+        "Subject": "Quick Suggestion for Your Website",
+        "Body": "Dear Adaeze Okoro,\n\nI recently reviewed your company website and noticed some key areas for improvement.\n\nPain points:\n- We always asist our clients with passion and precison.\n\nThese adjustments can enhance your brand perception and improve engagement. Would you be open to a quick call?\n\nBest regards,\nAutomation Outreach Engine",
+        "SentAt": "2025-08-28T22:28:20.7092477+01:00",
+        "IsReplied": false
+      }
+    ],
+    "Notes": "",
+    "PasswordHash": "",
+    "Salt": "",
+    "CreatedAt": "2025-09-09T19:59:01.8774189Z",
+    "LastLoginAt": null,
+    "IsActive": true
+  },
+  {
+    "Id": 0,
+    "Name": "Jubreel Iqbal",
+    "Email": "iqbal.jubreel@quantumlogix.com",
+    "Role": "CEO",
+    "Company": "quantumlogix",
+    "Inbox": [
+      {
+        "From": "bot@automation.local",
+        "To": "iqbal.jubreel@quantumlogix.com",
+        "Subject": "Quick Suggestion for Your Website",
+        "Body": "Dear Jubreel Iqbal,\n\nI recently reviewed your company website and noticed some key areas for improvement.\n\nPain points:\n- We always asist our clients with passion and precison.\n\nThese adjustments can enhance your brand perception and improve engagement. Would you be open to a quick call?\n\nBest regards,\nAutomation Outreach Engine",
+        "SentAt": "2025-08-28T22:28:20.6561734+01:00",
+        "IsReplied": false
+      }
+    ],
+    "Notes": "",
+    "PasswordHash": "",
+    "Salt": "",
+    "CreatedAt": "2025-09-09T19:59:01.8774347Z",
+    "LastLoginAt": null,
+    "IsActive": true
+  },
+  {
+    "Id": 1,
+    "Name": "dollarzh",
+    "Email": "masrooradegbola@gmail.com",
+    "Role": "User",
+    "Company": "zoomatou",
+    "Inbox": [],
+    "Notes": "",
+    "PasswordHash": "$2a$11$JVAg39vVINm/bGNJj8uMf.JWh3TRX8dz9uj9E.2j7meohQ1.3dV3y",
+    "Salt": "$2a$11$JVAg39vVINm/bGNJj8uMf.",
+    "CreatedAt": "2025-09-09T19:59:01.8664703Z",
+    "LastLoginAt": "2025-09-09T20:01:55.9956612Z",
+    "IsActive": true
+  }
+]

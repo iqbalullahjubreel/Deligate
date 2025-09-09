@@ -1,0 +1,5 @@
+Slow loading homepage
+No clear call-to-action
+Broken link on pricing page
+Site not responsive on mobile
+Ui is okay
